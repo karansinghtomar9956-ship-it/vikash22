@@ -59,13 +59,17 @@
       transform:translateY(-5px);
       box-shadow:0 0 35px rgba(0,0,0,0.2);
     }
+    /* ===== UPDATED LOGO STYLE ===== */
     .profile-pic{
       width:130px;
       height:130px;
-      object-fit:cover;
-      border-radius:50%;
+      object-fit:contain;          /* keeps full logo, no crop */
+      background:#fff;
+      padding:8px;
+      border-radius:16px;          /* rounded square (better for logos) */
       border:4px solid gold;
       margin-bottom:18px;
+      display:inline-block;
     }
     h1{
       font-size:26px;
@@ -162,8 +166,13 @@
 
   <br><br>
 
-  <!-- PROFILE IMAGE -->
-  <img src="https://karanmetalabe.com/wp-content/uploads/2025/11/download-9.jpg" alt="Pankaj Bhardwaj" class="profile-pic">
+  <!-- ===== NEW LOGO (replace src with your direct ImgBB URL) ===== -->
+  <img
+    src="https://i.ibb.co/B5TywVrg/logo.png"
+    alt="Pankaj Bhardwaj (WAY2LAABH)"
+    class="profile-pic"
+    loading="lazy"
+    onerror="this.onerror=null; this.src='https://karanmetalabe.com/wp-content/uploads/2025/11/download-9.jpg';">
 
   <h1>PANKAJ BHARDWAJ <br>(WAY2LAABH)</h1>
 
